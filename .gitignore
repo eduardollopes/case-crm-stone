@@ -1,0 +1,155 @@
+# ============================================================================
+# Case CRM - Analytics Engineer
+# .gitignore
+# ============================================================================
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+.env
+
+# ========================
+# IDE / Editor
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# Testing
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ========================
+# MyPy
+# ========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+*.log.*
+
+# ========================
+# Data Files (grandes)
+# ========================
+# Descomente se quiser ignorar CSVs grandes
+# data/*.csv
+# data/*.parquet
+# data/*.json
+
+# Delta Lake local
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ========================
+# Databricks
+# ========================
+.databricks/
+.databrickscfg
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# Secrets / Credentials
+# ========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+credentials/
+config/secrets.yaml
+
+# ========================
+# Temporary Files
+# ========================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ========================
+# Output Files
+# ========================
+output/
+exports/
+staging_*.csv
+quarantine_*.csv
+
+# ========================
+# Documentation Build
+# ========================
+docs/_build/
+site/
+
+# ========================
+# Case Specific
+# ========================
+# PDF do case (manter só txt)
+*.pdf
